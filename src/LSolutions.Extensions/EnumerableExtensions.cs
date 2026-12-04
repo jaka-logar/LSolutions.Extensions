@@ -36,6 +36,9 @@ namespace LSolutions.Extensions
             }
         }
 
+#if !NET6_0_OR_GREATER
+        // .NET 6+ has Enumerable.DistinctBy. A second one here would make every call ambiguous (CS0121)
+        // in a file that imports both System.Linq and LSolutions.Extensions.
         /// <summary>
         ///     Distinct by property specified
         /// </summary>
@@ -56,6 +59,7 @@ namespace LSolutions.Extensions
                 }
             }
         }
+#endif
 
         /// <summary>
         ///     Create multiple enumerable batches with max elements

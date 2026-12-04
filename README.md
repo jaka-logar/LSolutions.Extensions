@@ -1,6 +1,6 @@
 # LSolutions.Extensions
 
-Simple and very helpful extension methods used in every solution. Both for .NET Framework 4.5+ and .NET Standard 2.0+\
+Simple and very helpful extension methods used in every solution. For .NET Framework 4.5+, .NET Standard 2.0+ and .NET 8+\
 Available also as NuGet package.
 
 [![Build status](https://ci.appveyor.com/api/projects/status/bmjx6997lac1v9l9?svg=true)]([https://ci.appveyor.com/project/jaka-logar/lsolutions-extensions](https://ci.appveyor.com/project/jaka-logar/lsolutions-extensions))
@@ -16,7 +16,7 @@ Checks if IEnumerable is null or has no elements.
 Add item to list if item is not null.
 
 **DistinctBy**\
-Distinct by property specified.
+Distinct by property specified. Not in the .NET 8+ build: LINQ has its own `DistinctBy` since .NET 6, and two would make every call ambiguous.
 
 **Batch**\
 Create multiple enumerable batches with max elements.
